@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Align the pinned Debian image and signed APT snapshots to restore Docker CI
+  on amd64 and arm64.
+
 - Give Wiki pages readable filenames and update documentation links.
 - Add a single workflow to mirror `docs/` to the Wiki with the built-in
   Actions token, publishing only changed files after default-branch updates.

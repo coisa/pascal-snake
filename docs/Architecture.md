@@ -92,8 +92,9 @@ restoration, including Q, Esc and Ctrl-C.
 
 ## Build boundary
 
-The [Dockerfile](https://github.com/coisa/pascal-snake/blob/master/Dockerfile) pins the official Debian image digest, APT
-snapshot `20260901T000000Z` and `fp-compiler-3.2.2=3.2.2+dfsg-20`.
+The [Dockerfile](https://github.com/coisa/pascal-snake/blob/master/Dockerfile) pins one official Debian image digest for both the toolchain and game, the
+Bookworm and Bookworm Security APT snapshots at `20261221T000000Z`, and
+`fp-compiler-3.2.2=3.2.2+dfsg-20`.
 APT signatures and package hashes remain mandatory; only historical-index
 expiry is disabled. See [Debian snapshots](https://snapshot.debian.org/).
 

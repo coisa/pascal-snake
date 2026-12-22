@@ -46,6 +46,9 @@ workflow subdirectory is structural and follows that contract directly.
    owner-confirmed college origin and the single-prompt experiment without
    inventing course details, dates, grades or an objectively best AI model.
 7. Extend the pinned Docker toolchain for graphics and font dependencies.
+   Update the Debian digest and dated APT snapshots together. Keep APT
+   signature verification and run the build, tests and smoke checks on amd64
+   and arm64 before accepting the new inputs.
    Use a dummy SDL driver for bounded graphical replay/screenshots, preserve
    the non-root, network-free terminal image and document native dependencies.
 8. Run the complete suite, inspect rendered frames, obtain independent review,
